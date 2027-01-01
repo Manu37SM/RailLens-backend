@@ -6,7 +6,7 @@
 	<parent>
 		<groupId>org.springframework.boot</groupId>
 		<artifactId>spring-boot-starter-parent</artifactId>
-		<version>4.1.2</version>
+		<version>4.1.4</version>
 		<relativePath />
 	</parent>
 	<groupId>com.labs.train</groupId>
@@ -117,7 +117,7 @@
 		<dependency>
 			<groupId>org.springdoc</groupId>
 			<artifactId>springdoc-openapi-starter-webmvc-ui</artifactId>
-			<version>3.2.0</version>
+			<version>3.3.1</version>
 		</dependency>
 
 		<dependency>
@@ -215,7 +215,7 @@
 					<plugin>
 						<groupId>org.owasp</groupId>
 						<artifactId>dependency-check-maven</artifactId>
-						<version>13.0.0</version>
+						<version>13.1.0</version>
 						<executions>
 							<execution>
 								<goals>
